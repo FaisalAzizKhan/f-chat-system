@@ -3,6 +3,8 @@
 import { PrismaClient } from '@prisma/client';
 
 export const prisma = new PrismaClient();
+
+// Check the connection to the database
 export const connectToPostgreSQL = async () => {
   try {
     await prisma.$connect();

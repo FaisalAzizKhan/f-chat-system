@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
+    "types": ["node", "bun"],
     "module": "nodenext",
-     "types": ["jest", "node"],
     "moduleResolution": "nodenext",
     "resolvePackageJsonExports": true,
     "esModuleInterop": true,
